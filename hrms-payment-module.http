@@ -1,0 +1,6 @@
+@hrms_payment_module_HostAddress = http://localhost:5036
+
+GET {{hrms_payment_module_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
